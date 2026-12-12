@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="認識此刻的情緒，選擇感受與程度，為自己的心情留下紀錄。">
+  <title>認識我的情緒｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="emotion.html" aria-current="page">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li>
+        <li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li>
+        <li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li>
+        <li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>認識我的情緒</h1>
+      <p>情緒沒有對錯。試著停下來，看看現在的自己正在感受什麼。</p>
+    </header>
+
+    <form class="emotion-form" id="emotion-form">
+      <fieldset>
+        <legend>選擇此刻最接近的心情</legend>
+        <div class="emotion-options">
+          <label class="emotion-card" for="emotion-happy">
+            <input id="emotion-happy" name="emotion" type="radio" value="開心" required>
+            <span aria-hidden="true">☀️</span><span>開心</span>
+          </label>
+          <label class="emotion-card" for="emotion-sad">
+            <input id="emotion-sad" name="emotion" type="radio" value="難過">
+            <span aria-hidden="true">🌧️</span><span>難過</span>
+          </label>
+          <label class="emotion-card" for="emotion-angry">
+            <input id="emotion-angry" name="emotion" type="radio" value="生氣">
+            <span aria-hidden="true">🌋</span><span>生氣</span>
+          </label>
+          <label class="emotion-card" for="emotion-anxious">
+            <input id="emotion-anxious" name="emotion" type="radio" value="焦慮">
+            <span aria-hidden="true">☁️</span><span>焦慮</span>
+          </label>
+          <label class="emotion-card" for="emotion-calm">
+            <input id="emotion-calm" name="emotion" type="radio" value="平靜">
+            <span aria-hidden="true">🌿</span><span>平靜</span>
+          </label>
+          <label class="emotion-card" for="emotion-tired">
+            <input id="emotion-tired" name="emotion" type="radio" value="疲憊">
+            <span aria-hidden="true">🌙</span><span>疲憊</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="form-field">
+        <label for="emotion-level">心情程度（1 為較輕，5 為較強）</label>
+        <select id="emotion-level" name="level" required>
+          <option value="">請選擇程度</option>
+          <option value="1">1｜較輕</option>
+          <option value="2">2</option>
+          <option value="3">3｜中等</option>
+          <option value="4">4</option>
+          <option value="5">5｜較強</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="emotion-date">紀錄日期</label>
+        <input id="emotion-date" name="date" type="date" required>
+      </div>
+      <button type="submit">儲存情緒紀錄</button>
+      <p>情緒紀錄只會保存在目前瀏覽器；清除網站或瀏覽器資料可能造成紀錄遺失，且不會自動同步至其他裝置。</p>
+    </form>
+
+    <section class="emotion-result" aria-labelledby="emotion-result-title">
+      <h2 id="emotion-result-title">此刻的心情</h2>
+      <p id="emotion-result-message" aria-live="polite">完成選擇後，這裡會呈現你的情緒紀錄。</p>
+    </section>
+
+    <section class="emotion-history" aria-labelledby="emotion-history-title">
+      <h2 id="emotion-history-title">過去的情緒紀錄</h2>
+      <p>紀錄僅供個人整理與回顧，並保存在目前瀏覽器中。</p>
+      <ul id="emotion-history-list" aria-label="情緒紀錄清單"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

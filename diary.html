@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在心情日記裡寫下生活片刻，整理並回顧自己的心情。">
+  <title>心情日記｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html" aria-current="page">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>心情日記</h1>
+      <p>把想法寫下來，不需要完美，也不必急著找到答案。</p>
+    </header>
+
+    <section class="diary-editor" aria-labelledby="diary-editor-title">
+      <h2 id="diary-editor-title">寫一篇日記</h2>
+      <form class="diary-form" id="diary-form">
+        <div class="form-field">
+          <label for="diary-date">日期</label>
+          <input id="diary-date" name="date" type="date" required>
+        </div>
+        <div class="form-field">
+          <label for="diary-title">心情標題</label>
+          <input id="diary-title" name="title" type="text" maxlength="100" placeholder="為今天的心情取個名字" required>
+        </div>
+        <div class="form-field">
+          <label for="diary-content">日記內容</label>
+          <textarea id="diary-content" name="content" rows="8" placeholder="想寫多少都可以，這裡是留給自己的空間。" required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit">儲存日記</button>
+          <button type="reset">清除表單</button>
+        </div>
+        <p id="diary-form-status" aria-live="polite">日記只保存在目前瀏覽器；清除網站資料可能造成紀錄遺失，且不會自動同步至其他裝置。</p>
+      </form>
+    </section>
+
+    <section class="diary-history" aria-labelledby="diary-history-title">
+      <h2 id="diary-history-title">過去的日記</h2>
+      <p>儲存的日記將列在這裡，供你日後回顧。</p>
+      <ul class="diary-list" id="diary-list">
+        <li class="diary-entry-placeholder">目前沒有顯示日記。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

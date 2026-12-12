@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="了解心情療癒站的創立理念、服務特色、常見問題與聯絡方式。">
+  <title>關於我們｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html" aria-current="page">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>關於我們</h1>
+      <p>為日常生活留一個可以停下來、重新照顧自己的地方。</p>
+    </header>
+
+    <section class="brand-story" aria-labelledby="brand-story-title">
+      <h2 id="brand-story-title">品牌創立理念</h2>
+      <p>心情療癒站希望成為一個溫柔、容易親近的自我照顧入口，讓每個人都能用自己的方式認識情緒、記錄心情，並在生活中找到休息片刻。</p>
+    </section>
+
+    <section class="service-purpose" aria-labelledby="service-purpose-title">
+      <h2 id="service-purpose-title">網站服務宗旨</h2>
+      <p>我們提供情緒紀錄、心情日記、呼吸練習、療癒語錄、活動推薦及一般自我探索測驗，陪伴使用者整理感受與發現適合自己的日常方式。</p>
+    </section>
+
+    <section class="site-features" aria-labelledby="site-features-title">
+      <h2 id="site-features-title">網站特色</h2>
+      <ul>
+        <li>以溫柔、不評斷的文字陪伴使用者。</li>
+        <li>提供不同情境的情緒整理與自我照顧入口。</li>
+        <li>個人紀錄規劃儲存於使用者的瀏覽器；清除瀏覽器資料可能造成紀錄遺失。</li>
+        <li>心情測驗僅供一般自我探索，不提供心理疾病診斷。</li>
+      </ul>
+    </section>
+
+    <section class="faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title">常見問題</h2>
+      <details>
+        <summary>網站會將我的日記上傳到網路嗎？</summary>
+        <p>網站規劃將個人情緒與日記資料保存在目前使用的瀏覽器中，不代表雲端備份。請勿在共用裝置留下不希望他人看到的內容。</p>
+      </details>
+      <details>
+        <summary>清除瀏覽器資料後，紀錄還會保留嗎？</summary>
+        <p>清除網站資料可能會刪除儲存在瀏覽器中的紀錄，且通常無法復原。</p>
+      </details>
+      <details>
+        <summary>心情測驗可以診斷心理疾病嗎？</summary>
+        <p>不可以。測驗僅供一般自我探索，不能取代專業人員的評估、診斷或協助。</p>
+      </details>
+      <details>
+        <summary>聯絡表單送出後會寄出訊息嗎？</summary>
+        <p>目前此階段僅建立表單結構，尚未設定資料傳送或收件服務，因此填寫內容不會送達網站管理者。</p>
+      </details>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">聯絡我們</h2>
+      <p>表單目前僅為頁面結構示意，尚未連接訊息傳送服務。</p>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-field">
+          <label for="contact-name">姓名</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-email">電子郵件</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-subject">主旨</label>
+          <input id="contact-subject" name="subject" type="text" required>
+        </div>
+        <div class="form-field">
+          <label for="contact-message">留言內容</label>
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit">送出表單</button>
+        <p id="contact-form-status" aria-live="polite">表單尚未設定資料傳送功能，請勿輸入敏感個人資料。</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

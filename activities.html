@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="探索閱讀、音樂、大自然、居家放鬆與自我照顧等療癒活動。">
+  <title>療癒活動推薦｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html" aria-current="page">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>療癒活動推薦</h1>
+      <p>不需要做很多，選一件此刻做得到的小事就很好。</p>
+    </header>
+
+    <nav class="activity-category-nav" aria-label="活動分類">
+      <ul>
+        <li><a href="#activity-list-title" data-activity-filter="all">全部活動</a></li>
+        <li><a href="#reading-writing">閱讀與寫作</a></li>
+        <li><a href="#music-art">音樂與藝術</a></li>
+        <li><a href="#nature-walk">大自然散步</a></li>
+        <li><a href="#home-relaxation">居家放鬆</a></li>
+        <li><a href="#self-care">自我照顧</a></li>
+      </ul>
+    </nav>
+
+    <section class="activity-list" aria-labelledby="activity-list-title">
+      <h2 id="activity-list-title">為自己挑一個小活動</h2>
+      <article class="activity-card" id="reading-writing">
+        <figure class="activity-visual">
+          <span role="img" aria-label="打開的書本圖示">📖</span>
+          <figcaption>閱讀與寫作</figcaption>
+        </figure>
+        <h3>讀幾頁喜歡的書</h3>
+        <p>挑一本讓你感到自在的書，不必設定閱讀目標，讀到想停下來時就休息。</p>
+        <p><strong>建議時間：</strong>5 至 15 分鐘</p>
+        <button type="button" aria-label="收藏活動：讀幾頁喜歡的書">收藏活動</button>
+      </article>
+
+      <article class="activity-card" id="music-art">
+        <figure class="activity-visual">
+          <span role="img" aria-label="音符圖示">🎵</span>
+          <figcaption>音樂與藝術</figcaption>
+        </figure>
+        <h3>聽一首喜歡的音樂</h3>
+        <p>找個舒服的位置，專心聽一首歌，留意旋律帶給自己的感受。</p>
+        <p><strong>建議時間：</strong>一首歌的時間</p>
+        <button type="button" aria-label="收藏活動：聽一首喜歡的音樂">收藏活動</button>
+      </article>
+
+      <article class="activity-card" id="nature-walk">
+        <figure class="activity-visual">
+          <span role="img" aria-label="樹木與自然圖示">🌳</span>
+          <figcaption>大自然散步</figcaption>
+        </figure>
+        <h3>到附近走一小段路</h3>
+        <p>在安全且方便的路線慢慢走，觀察周遭的光線、樹木或天空。</p>
+        <p><strong>建議時間：</strong>依自己的體力與狀況調整</p>
+        <button type="button" aria-label="收藏活動：到附近走一小段路">收藏活動</button>
+      </article>
+
+      <article class="activity-card" id="home-relaxation">
+        <figure class="activity-visual">
+          <span role="img" aria-label="舒適居家空間圖示">🛋️</span>
+          <figcaption>居家放鬆</figcaption>
+        </figure>
+        <h3>整理一個舒服的小角落</h3>
+        <p>選擇一處小空間，放好喜歡的物品，打造短暫休息的地方。</p>
+        <p><strong>建議時間：</strong>5 至 10 分鐘</p>
+        <button type="button" aria-label="收藏活動：整理一個舒服的小角落">收藏活動</button>
+      </article>
+
+      <article class="activity-card" id="self-care">
+        <figure class="activity-visual">
+          <span role="img" aria-label="愛心圖示">💛</span>
+          <figcaption>自我照顧</figcaption>
+        </figure>
+        <h3>為自己準備一杯飲品</h3>
+        <p>慢慢準備一杯自己喜歡的飲品，坐下來感受片刻休息。</p>
+        <p><strong>建議時間：</strong>依自己的步調安排</p>
+        <button type="button" aria-label="收藏活動：為自己準備一杯飲品">收藏活動</button>
+      </article>
+    </section>
+    <p id="activity-status" aria-live="polite">活動收藏狀態將顯示於此。</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

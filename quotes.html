@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="依照不同心情瀏覽每日療癒語錄，收藏或複製想分享的文字。">
+  <title>每日療癒語錄｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html" aria-current="page">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>每日療癒語錄</h1>
+      <p>挑一段適合現在的文字，讓它陪你度過今天的一小段時光。</p>
+    </header>
+
+    <section class="featured-quote" aria-labelledby="featured-quote-title">
+      <h2 id="featured-quote-title">今日療癒語錄</h2>
+      <article class="quote-card" id="current-quote">
+        <blockquote>
+          <p>允許自己慢慢來，也是一種勇敢。</p>
+        </blockquote>
+        <p class="quote-category">分類：溫柔鼓勵</p>
+      </article>
+      <div class="quote-actions" role="group" aria-label="語錄操作">
+        <button id="random-quote" type="button">隨機抽取語錄</button>
+        <button id="save-quote" type="button">收藏這則語錄</button>
+        <button id="copy-quote" type="button">複製語錄</button>
+      </div>
+      <p id="quote-status" aria-live="polite">語錄操作狀態將顯示於此。</p>
+    </section>
+
+    <section class="quote-categories" aria-labelledby="quote-categories-title">
+      <h2 id="quote-categories-title">依心情探索分類</h2>
+      <div class="form-field">
+        <label for="quote-category">選擇語錄分類</label>
+        <select id="quote-category" name="category">
+          <option value="all">全部分類</option>
+          <option value="self-affirmation">自我肯定</option>
+          <option value="stress">面對壓力</option>
+          <option value="setback">面對挫折</option>
+          <option value="letting-go">學會放下</option>
+          <option value="gentle-encouragement">溫柔鼓勵</option>
+        </select>
+      </div>
+      <ul class="quote-category-list">
+        <li>自我肯定</li>
+        <li>面對壓力</li>
+        <li>面對挫折</li>
+        <li>學會放下</li>
+        <li>溫柔鼓勵</li>
+      </ul>
+      <ul class="quote-list" id="quote-list" aria-label="療癒語錄清單"></ul>
+    </section>
+
+    <section class="saved-quotes" aria-labelledby="saved-quotes-title">
+      <h2 id="saved-quotes-title">我收藏的語錄</h2>
+      <ul id="saved-quote-list">
+        <li class="empty-state">尚未收藏語錄。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在療癒放鬆室跟隨吸氣與吐氣提示，練習一段深呼吸。">
+  <title>療癒放鬆室｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html" aria-current="page">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>療癒放鬆室</h1>
+      <p>找一個舒服的姿勢，依照自己的步調練習。任何時候都可以停止。</p>
+    </header>
+
+    <section class="breathing-instructions" aria-labelledby="breathing-instructions-title">
+      <h2 id="breathing-instructions-title">深呼吸練習</h2>
+      <p>讓呼吸保持自然，不需要勉強吸得很深或刻意憋氣。如果感到不舒服，請回到平常的呼吸並停止練習。</p>
+    </section>
+
+    <section class="relax-container" aria-labelledby="relax-practice-title">
+      <h2 id="relax-practice-title">跟著呼吸慢下來</h2>
+      <div class="breathing-animation" id="breathing-animation" aria-label="呼吸動畫預留區">
+        <p id="breathing-prompt" aria-live="polite">準備好時，按下開始練習。</p>
+      </div>
+      <p class="breathing-phase">呼吸提示：<span id="breathing-phase-text">等待開始</span></p>
+      <p class="relax-timer">練習時間：<time id="relax-timer" aria-live="off">01:00</time></p>
+      <div class="relax-controls" role="group" aria-label="呼吸練習控制">
+        <button id="relax-start" type="button">開始練習</button>
+        <button id="relax-pause" type="button">暫停練習</button>
+        <button id="relax-restart" type="button">重新開始</button>
+      </div>
+      <p id="relax-completion-message" aria-live="polite">完成練習後，這裡會顯示提示。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>

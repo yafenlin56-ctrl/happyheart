@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="透過一般自我探索題目整理近期心情，並閱讀溫柔的自我照顧建議。">
+  <title>我的心情測驗｜心情療癒站</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <a class="site-brand" href="index.html" aria-label="心情療癒站首頁">
+      <span class="site-logo" aria-hidden="true">☾</span>
+      <span>心情療癒站</span>
+    </a>
+    <nav class="site-nav" aria-label="主要導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html" aria-current="page">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <header class="page-intro">
+      <h1>我的心情測驗</h1>
+      <p>用幾個問題整理近期感受，看看現在的自己可能需要什麼。</p>
+    </header>
+
+    <aside class="quiz-notice" aria-labelledby="quiz-notice-title">
+      <h2 id="quiz-notice-title">測驗使用說明</h2>
+      <p>本測驗僅供一般自我探索與生活參考，不具心理疾病診斷能力，也不能取代專業評估或協助。請依自己的感受作答，沒有標準答案。</p>
+    </aside>
+
+    <section class="quiz-container" aria-labelledby="quiz-section-title">
+      <h2 id="quiz-section-title">開始自我探索</h2>
+      <p id="quiz-progress-label">作答進度：第 1 題，共 2 題</p>
+      <progress id="quiz-progress" value="1" max="2" aria-labelledby="quiz-progress-label">1 / 2</progress>
+
+      <form id="mood-quiz-form">
+        <fieldset class="quiz-question" id="question-one">
+          <legend>第 1 題：最近的你比較常有哪種感受？（單選）</legend>
+          <label for="answer-one-a"><input id="answer-one-a" name="question-one" type="radio" value="positive"> 對日常事物仍抱有期待</label>
+          <label for="answer-one-b"><input id="answer-one-b" name="question-one" type="radio" value="sensitive"> 容易受到周遭氣氛影響</label>
+          <label for="answer-one-c"><input id="answer-one-c" name="question-one" type="radio" value="stressed"> 常覺得事情很多、難以放鬆</label>
+          <label for="answer-one-d"><input id="answer-one-d" name="question-one" type="radio" value="rest"> 想暫時停下來休息</label>
+        </fieldset>
+
+        <fieldset class="quiz-question" id="question-two">
+          <legend>第 2 題：哪些小事可能幫助你感到舒服一些？（可複選）</legend>
+          <label for="answer-two-a"><input id="answer-two-a" name="question-two" type="checkbox" value="talk"> 和信任的人聊聊</label>
+          <label for="answer-two-b"><input id="answer-two-b" name="question-two" type="checkbox" value="quiet"> 安靜地獨處一會兒</label>
+          <label for="answer-two-c"><input id="answer-two-c" name="question-two" type="checkbox" value="movement"> 散步或做些輕鬆活動</label>
+          <label for="answer-two-d"><input id="answer-two-d" name="question-two" type="checkbox" value="unsure"> 我還不確定</label>
+        </fieldset>
+
+        <div class="quiz-navigation" role="group" aria-label="測驗題目導覽">
+          <button type="button" id="quiz-previous">上一題</button>
+          <button type="button" id="quiz-next">下一題</button>
+          <button type="submit" id="quiz-submit">查看測驗結果</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="quiz-result" id="quiz-result" aria-labelledby="quiz-result-title">
+      <h2 id="quiz-result-title">測驗結果</h2>
+      <p id="quiz-result-message" aria-live="polite">完成作答後，這裡會顯示自我探索結果。</p>
+      <ul aria-label="可能的心情探索分類">
+        <li>陽光樂觀型</li>
+        <li>溫柔敏感型</li>
+        <li>壓力疲憊型</li>
+        <li>需要休息型</li>
+      </ul>
+      <button type="button" id="quiz-save-result" disabled>儲存本次測驗結果</button>
+      <p id="quiz-save-status" aria-live="polite">測驗結果不會自動保存。</p>
+    </section>
+
+    <section class="quiz-suggestions" aria-labelledby="quiz-suggestions-title">
+      <h2 id="quiz-suggestions-title">給自己的療癒建議</h2>
+      <p id="quiz-suggestion-message" aria-live="polite">結果與一般自我照顧建議將顯示於此，請挑選適合自己的方式。</p>
+      <button type="button" id="quiz-restart">重新測驗</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>心情療癒站｜陪你練習溫柔地照顧自己。</p>
+    <nav aria-label="頁尾導覽">
+      <ul>
+        <li><a href="index.html">首頁</a></li><li><a href="emotion.html">認識我的情緒</a></li>
+        <li><a href="diary.html">心情日記</a></li><li><a href="relax.html">療癒放鬆室</a></li>
+        <li><a href="quotes.html">每日療癒語錄</a></li><li><a href="activities.html">療癒活動推薦</a></li>
+        <li><a href="quiz.html">我的心情測驗</a></li><li><a href="about.html">關於我們</a></li>
+      </ul>
+    </nav>
+    <small>本網站內容提供一般自我照顧與探索參考，不取代專業協助。© 心情療癒站</small>
+  </footer>
+</body>
+</html>
